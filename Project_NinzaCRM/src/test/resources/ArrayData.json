@@ -1,0 +1,31 @@
+[
+{
+	"Browser" : "Edge",
+	"URL" : "www.google.com",
+	"Username" : "Admin",
+	"Password" : "Pa$$word12",
+	"PhNo" : 987651234512131,
+	"WaitTime" : 15,
+	"Env" : ["DE","TE","PE","UAT"]
+}
+
+{
+	"Browser" : "Chrome",
+	"URL" : "www.facebook.com",
+	"Username" : "server",
+	"Password" : "Pa$$word34",
+	"PhNo" : 987651234511111,
+	"WaitTime" : 20,
+	"Env" : ["DE","TE","PE","UAT"]
+}
+
+{
+	"Browser" : "Firefox",
+	"URL" : "www.swiggy.com",
+	"Username" : "bartender",
+	"Password" : "Pa$$word56",
+	"PhNo" : 987651234544444,
+	"WaitTime" : 30,
+	"Env" : ["DE","TE","PE","UAT"]
+}
+]

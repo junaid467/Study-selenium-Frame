@@ -1,0 +1,9 @@
+{
+	"Browser" : "Edge",
+	"URL" : "www.google.com",
+	"Username" : "Admin",
+	"Password" : "Pa$$word12",
+	"PhNo" : 987651234512131,
+	"WaitTime" : 15,
+	"Env" : ["DE","TE","PE","UAT"]
+}
